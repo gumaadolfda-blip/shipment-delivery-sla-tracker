@@ -8,7 +8,7 @@ An operational Excel workbook template built for logistics and supply chain team
 ## Dashboard Preview
 ![Executive KPIs and Performance Tables](dashboard1.png)
 
-![Delay Root Cause Breakdown and SLA Charts](dashboard.png)
+![Delay Root Cause Breakdown and SLA Charts](dashboard2.png)
 
 ## Key Capabilities & Tabs
 - **Dashboard:** Executive KPI cards (`16` sample shipments logged, `62.5%` overall OTD, `6` delayed/at-risk shipments, `0.8` average delay days, and `241,350 AED` total freight spend), breakdown tables by **Transport Mode** (`Road`, `Sea`, `Air`, `Rail`) and **SLA Status** (`ON TIME`, `AT RISK`, `DELAYED`, `CANCELLED`), delay root-cause summary, and visual charts.
