@@ -6,9 +6,9 @@ An operational Excel workbook template built for logistics and supply chain team
 - **Saved Template:** `Shipment_Delivery_SLA_Tracker_Template.xlsx`
 
 ## Dashboard Preview
-![Executive KPIs and Performance Tables](assets/dashboard-kpis-and-tables.png)
+![Executive KPIs and Performance Tables](dashboard1.png)
 
-![Delay Root Cause Breakdown and SLA Charts](assets/dashboard-charts-and-root-cause.png)
+![Delay Root Cause Breakdown and SLA Charts](dashboard.png)
 
 ## Key Capabilities & Tabs
 - **Dashboard:** Executive KPI cards (`16` sample shipments logged, `62.5%` overall OTD, `6` delayed/at-risk shipments, `0.8` average delay days, and `241,350 AED` total freight spend), breakdown tables by **Transport Mode** (`Road`, `Sea`, `Air`, `Rail`) and **SLA Status** (`ON TIME`, `AT RISK`, `DELAYED`, `CANCELLED`), delay root-cause summary, and visual charts.
@@ -20,7 +20,7 @@ An operational Excel workbook template built for logistics and supply chain team
 ## Additional Tab Previews
 | User Guide (`Start_Here`) | Settings & Dropdown Lists (`Settings_&_KPIs`) |
 | --- | --- |
-| ![Start Here Guide](assets/start-here-guide.png) | ![Settings and KPIs](assets/settings-and-kpis.png) |
+| ![Start Here Guide](starthere.png) | ![Settings and KPIs](setting.png) |
 
 ## Built By
 **Guma Adolf** — Founder, **NG Advisory Co.** (UAE)  
